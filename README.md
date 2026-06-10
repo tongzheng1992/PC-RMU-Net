@@ -1,5 +1,5 @@
 # PC-RMU-Net
-This is the code availability of the paper "Three-Dimensional Ground Penetrating Radar Inversion for Urban Road Defect via Integrating Physics Constraints, Style Transfer, and Multi-Scale Features Aggregation", under review in the journal of Measurement.
+PC RMU-Net.py is the code availability of the paper "Three-Dimensional Ground Penetrating Radar Inversion for Urban Road Defect via Integrating Physics Constraints, Style Transfer, and Multi-Scale Features Aggregation", under review in the journal of Measurement.
 
 The explaination and usage of the code will be carefully edited in the coming weeks.
 
